@@ -17,4 +17,4 @@ jobs:
       - run: pip install requests curl_cffi
       - env:
           ADMIN_TOKEN: ${{ secrets.ADMIN_TOKEN }}
-        run: python scraper.py
+        run: python -u scraper.py
